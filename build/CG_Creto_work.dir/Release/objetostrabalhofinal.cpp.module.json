@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CG_Creto_work.dir\\Release\\objetosTrabalhofinal.obj",
+            "outputs": [
+                "CG_Creto_work.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+# Target labels
+ raylib-populate
+# Source files and their labels
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/f1348e5384a6c6bae73785640210135c/raylib-populate.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/121f1de6a58fad34bb6921d5ecaa2519/raylib-populate-complete.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-build.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-configure.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-download.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-install.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-mkdir.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-patch.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-test.rule
+C:/Users/caiov/CG_final/ComputerGraphics/build/_deps/raylib-subbuild/CMakeFiles/2a6fb6542fd065bf323d7c80f3edbfa6/raylib-populate-update.rule

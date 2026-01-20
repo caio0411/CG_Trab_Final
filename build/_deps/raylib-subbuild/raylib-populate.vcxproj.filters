@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\2a6fb6542fd065bf323d7c80f3edbfa6\raylib-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\121f1de6a58fad34bb6921d5ecaa2519\raylib-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\f1348e5384a6c6bae73785640210135c\raylib-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\caiov\CG_final\ComputerGraphics\build\_deps\raylib-subbuild\CMakeFiles\raylib-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6B0B3AB8-6B11-31D8-BB48-5956EF4271B5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

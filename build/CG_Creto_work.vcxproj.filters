@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\Algebra.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Plano\Plano.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Circulo\Circulo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Triangulo\Triangulo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Iluminacao\Iluminacao.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Objeto\Objeto.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Raio\Raio.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Esfera\Esfera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Cilindro\Cilindro.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Cone\Cone.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Material\Material.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Malha\Malha.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Ponto\Ponto.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Aresta\Aresta.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Textura\Textura.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\PlanoTextura\PlanoTextura.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\Camera\Camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\ObjetoComplexo\ObjetoComplexo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\bin\Trabalho_Final.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\calcular_intersecao.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\inicializar_objetos.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\caiov\CG_final\ComputerGraphics\src\objetosTrabalhofinal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\caiov\CG_final\ComputerGraphics\src\calcular_intersecao.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\caiov\CG_final\ComputerGraphics\src\inicializar_objetos.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\caiov\CG_final\ComputerGraphics\src\objetosTrabalhofinal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{EA8A5BFE-628B-3583-B2EA-0AADD2C39673}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{EE8CC527-18E5-3A7F-BA5D-86FA646A9831}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

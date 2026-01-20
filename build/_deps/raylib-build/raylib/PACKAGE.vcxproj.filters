@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\caiov\CG_final\ComputerGraphics\build\CMakeFiles\b70cc762eab2e0cc801b57dd14718bb2\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{680D09BF-1627-318F-B2A0-EA74F4EAD933}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

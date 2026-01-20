@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CG_Creto_work.dir\\Release\\Cilindro.obj",
+            "outputs": [
+                "CG_Creto_work.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}

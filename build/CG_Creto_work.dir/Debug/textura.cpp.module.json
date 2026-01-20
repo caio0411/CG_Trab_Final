@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CG_Creto_work.dir\\Debug\\Textura.obj",
+            "outputs": [
+                "C:\\Users\\caiov\\CG_final\\ComputerGraphics\\build\\CG_Creto_work.dir\\Debug\\vc145.pdb",
+                "CG_Creto_work.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}
